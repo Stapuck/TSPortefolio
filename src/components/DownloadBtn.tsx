@@ -56,7 +56,7 @@ const DownloadButton: React.FC<DownloadButtonProps> = ({
         break;
       case "Budget":
         // fileToDownload = lang === "en" ? pdfBudget_EN : pdfBudget_FR;
-        fileToDownload = "/pdfs/Finance_season.xlsx"; // Always download the Excel file for Budget
+        fileToDownload = "/pdfs/Budget_Kayak_Saramandif.xlsx";
         break;
       case "Sponsor":
         fileToDownload = lang === "en" ? pdfSponsor_EN : pdfSponsor_FR;

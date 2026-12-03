@@ -25,35 +25,130 @@ export interface EventType {
   type_event_fr?: string;
 }
 
-export const next_date: EventType[] = [
-  //todo :rajouter les photos lorsque les evenement se rapprocheront.
-  // coming later
-  //2028
+// type event : championship
 
-  // {
-  //   lieu_fr: "",
-  //   lieu_en: "",
-  //   date: "February 2027",
-  //   date_fin: "",
-  //   event_en: "African Championship",
-  //   event_fr: "championnat d’Afrique 2027",
-  //   type: "sport",
-  //   type_event_en: "championship",
-  //   type_event_fr: "championnat",
-  //   photobg: "",
-  // },
-  // {
-  //   lieu_fr: "La Réunion",
-  //   lieu_en: "Reunion",
-  //   date: "January 2027",
-  //   date_fin: "",
-  //   event_en: "Reunion Winter Training Camp",
-  //   event_fr: "stage Réunion hiver 2027",
-  //   type: "sport",
-  //   type_event_en: "training_camp",
-  //   type_event_fr: "stage",
-  //   photobg: "",
-  // },
+export const next_date: EventType[] = [
+ 
+  //2028
+  {
+    lieu_fr: "Pau, France",
+    lieu_en: "Pau, France",
+    date: "March 20, 2027 15:00",
+    date_fin: "March 20, 2027 18:00",
+    event_en: "Cesi Graduation & Diploma Ceremony",
+    event_fr: "Remise des diplômes CESI",
+    type: "pro",
+    type_event_en: "graduation",
+    type_event_fr: "diplome",
+    photobg: "",
+    link_result: ""
+  },
+ 
+  {
+    lieu_fr: "La Seu d'Urgell, Espagne",
+    lieu_en: "La Seu d'Urgell, Spain",
+    date: "March 6, 2027 10:00",
+    date_fin: "March 7, 2027 18:00",
+    event_en: "Slalom World Ranking Race",
+    event_fr: "Course de classement mondial de slalom",
+    type: "sport",
+    type_event_en: "ranking race",
+    type_event_fr: "course de classement",
+    photobg: "",
+    link_result: "https://paddleworldwide.com/competitions/2027-slalom-world-ranking-race-copa-pirineus-2910"
+  },
+  {
+    lieu_fr: "Prague, République tchèque",
+    lieu_en: "Prague, Czech Republic",
+    date: "June 4, 2027 10:00",
+    date_fin: "June 6, 2027 18:00",
+    event_en: "Slalom World Cup Prague",
+    event_fr: "Coupe du monde de slalom de Prague",
+    type: "sport",
+    type_event_en: "world cup",
+    type_event_fr: "coupe du monde",
+    photobg: "",
+    link_result: "https://paddleworldwide.com/competitions/2027-slalom-paddle-world-series-prague"
+  },
+  {
+    lieu_fr: "Augsbourg, Allemagne",
+    lieu_en: "Augsburg, Germany",
+    date: "June 11, 2027 10:00",
+    date_fin: "June 13, 2027 18:00",
+    event_en: "Slalom World Cup Augsburg",
+    event_fr: "Coupe du monde de slalom d'Augsbourg",
+    type: "sport",
+    type_event_en: "world cup",
+    type_event_fr: "coupe du monde",
+    photobg: "",
+    link_result: "https://paddleworldwide.com/competitions/2027-slalom-paddle-world-series-augsburg"
+  },
+  {
+    lieu_fr: "Pau, France",
+    lieu_en: "Pau, France",
+    date: "June 25, 2027 10:00",
+    date_fin: "June 27, 2027 18:00",
+    event_en: "Slalom World Cup Pau",
+    event_fr: "Coupe du monde de slalom de Pau",
+    type: "sport",
+    type_event_en: "world cup",
+    type_event_fr: "coupe du monde",
+    photobg: "",
+    link_result: "https://paddleworldwide.com/competitions/2027-slalom-paddle-world-series-pau"
+  },
+  {
+    lieu_fr: "Lee Valley, Londres, Royaume-Uni",
+    lieu_en: "Lee Valley, London, United Kingdom",
+    date: "August 20, 2027 10:00",
+    date_fin: "August 22, 2027 18:00",
+    event_en: "Slalom World Cup Lee Valley",
+    event_fr: "Coupe du monde de slalom de Lee Valley",
+    type: "sport",
+    type_event_en: "world cup",
+    type_event_fr: "coupe du monde",
+    photobg: "",
+    link_result: "https://paddleworldwide.com/competitions/2027-slalom-paddle-world-series-lee-valley"
+  },
+  {
+    lieu_fr: "La Seu d'Urgell, Espagne",
+    lieu_en: "La Seu d'Urgell, Spain",
+    date: "September 7, 2027 10:00",
+    date_fin: "September 12, 2027 18:00",
+    event_en: "ICF Canoe Slalom World Championships",
+    event_fr: "Championnats du monde de canoë slalom",
+    type: "sport",
+    type_event_en: "world championship",
+    type_event_fr: "championnat du monde",
+    photobg: "",
+    link_result: "https://paddleworldwide.com/competitions/2027-slalom-paddle-world-championships"
+  },
+  {
+    lieu_fr: "Montgomery, États-Unis",
+    lieu_en: "Montgomery, USA",
+    date: "September 30, 2027 10:00",
+    date_fin: "October 3, 2027 18:00",
+    event_en: "Slalom World Cup Montgomery",
+    event_fr: "Coupe du monde de slalom de Montgomery",
+    type: "sport",
+    type_event_en: "world cup",
+    type_event_fr: "coupe du monde",
+    photobg: "",
+    link_result: "https://paddleworldwide.com/competitions/2027-slalom-paddle-world-series-montgomery"
+  },
+
+  {
+    lieu_fr: "Saint Suzanne, Réunion, France",
+    lieu_en: "Saint Suzanne, Réunion, France",
+    date: "January 15, 2027 10:00",
+    date_fin: "February 24, 2027 18:00",
+    event_en: "Winter Training Camp in Reunion Island",
+    event_fr: "Camp d'entrainement d'hiver à l'île de la Réunion",
+    type: "sport",
+    type_event_en: "training camp",
+    type_event_fr: "camp d'entrainement",
+    photobg: "",
+    link_result: ""
+  },
 
   //2027
 
@@ -164,45 +259,6 @@ export const next_date: EventType[] = [
     type_event_fr: "entrainement",
     photobg: "https://tse3.mm.bing.net/th/id/OIP.XYuvIfB4qfVkDNRgnVVp5AHaE8?rs=1&pid=ImgDetMain&o=7&rm=3",
   },
-  // {
-  //   date: "June 12, 2026 08:00",
-  //   date_fin: "June 14, 2026 18:00",
-  //   type: "sport",
-  //   lieu_fr: "Augsburg, Allemagne",
-  //   lieu_en: "Augsburg, Germany",
-  //   event_en: "2026 ICF Canoe Slalom World Cup Augsburg",
-  //   event_fr: "Coupe du monde 3 à Augsburg",
-  //   link_result:
-  //     "https://www.canoeicf.com/canoe-slalom-world-cup/augsburg-2026",
-  //   type_event_en: "worldcup",
-  //   type_event_fr: "coupe du monde",
-  // },
-  // {
-  //   date: "June 05, 2026 08:00",
-  //   date_fin: "June 07, 2026 18:00",
-  //   type: "sport",
-  //   lieu_fr: "Prague, République tchèque",
-  //   lieu_en: "Prague, Czech Republic",
-  //   event_en: "2026 ICF Canoe Slalom World Cup Prague",
-  //   event_fr: "Coupe du monde 2 à Prague",
-  //   link_result: "https://www.canoeicf.com/canoe-slalom-world-cup/prague-2026",
-  //   type_event_en: "worldcup",
-  //   type_event_fr: "coupe du monde",
-  // },
-  // {
-  //   date: "May 29, 2026 08:00",
-  //   date_fin: "May 31, 2026 18:00",
-  //   type: "sport",
-  //   lieu_fr: "Tacen, Slovénie",
-  //   lieu_en: "Tacen, Slovenia",
-  //   event_en: "2026 ICF Canoe Slalom World Cup Tacen",
-  //   event_fr: "Coupe du monde 1 à Tacen",
-  //   link_result:
-  //     "https://www.canoeicf.com/canoe-slalom-world-cup/ljubljana-tacen-2026",
-  //   type_event_en: "worldcup",
-  //   type_event_fr: "coupe du monde",
-
-  // },
   {
     date: "June 06, 2026 08:00",
     date_fin: "June 07, 2026 18:00",
