@@ -17,10 +17,30 @@ import {
 } from "lucide-react";
 import { FaInstagram } from "react-icons/fa";
 import { LuLinkedin } from "react-icons/lu";
+// import { next_date, type EventType } from "../medias/index-global.ts";
+import { next_date } from "../medias/index-global.ts";
+// import { events } from "../data/events.ts";
+
+
 const Contact: React.FC = () => {
   const { t } = useTranslation();
   // const initialLang = document.documentElement.lang || "fr";
   const initialLang = localStorage.getItem("lang") || "fr";
+
+
+  const getCurrentEvent = (now: Date = new Date()) => {
+  return next_date
+    .filter((event : any) => {
+      const start = new Date(event.date);
+      const end = new Date(event.date_fin || event.date);
+      // On compte les journées entières
+      start.setHours(0, 0, 0, 0);
+      end.setHours(23, 59, 59, 999);
+      return now >= start && now <= end;
+    })
+    // En cas de chevauchement, l'événement commencé le plus récemment gagne
+    .sort((a : any, b : any) => new Date(b.date).getTime() - new Date(a.date).getTime())[0];
+};
 
   useEffect(() => {
     document.title = "TS - Contact";
@@ -96,16 +116,28 @@ const Contact: React.FC = () => {
     // }
   ];
 
+  const currentEvent = getCurrentEvent();
+
   const quickInfo = [
     {
       icon: MapPin,
       title_fr: "Localisation",
-      title_en: "Localisation",
-      value_fr: "Pau, France",
-      value_en: "Pau, France",
-      description_fr: "Vie quotidienne et d'entraînement",
-      description_en: "Daily life and training base",
+      title_en: "Location",
+      value_fr: currentEvent?.lieu_fr ?? "Pau, France",
+      value_en: currentEvent?.lieu_en ?? "Pau, France",
+      description_fr: currentEvent?.event_fr ?? "Vie quotidienne et d'entraînement",
+      description_en: currentEvent?.event_en ?? "Daily life and training base",
     },
+  // const quickInfo = [
+  //   {
+  //     icon: MapPin,
+  //     title_fr: "Localisation",
+  //     title_en: "Localisation",
+  //     value_fr: "Pau, France",
+  //     value_en: "Pau, France",
+  //     description_fr: "Vie quotidienne et d'entraînement",
+  //     description_en: "Daily life and training base",
+  //   },
     {
       icon: Clock,
       title_fr: "Timezone",
